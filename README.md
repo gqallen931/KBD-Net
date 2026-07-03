@@ -249,8 +249,8 @@ x ──→ KBD-Conv ── BN ── SiLU ──→ KBD-Conv ── BN ── (
 
 ```bash
 cd <your-workdir>
-git clone <this-repo> KBD-Net
-cd KBD-Net/main
+git clone https://github.com/gqallen931/KBD-Net.git
+cd KBD-Net
 ```
 
 ### 2. Create environment (three options)
@@ -771,7 +771,7 @@ Feel free to reach out about: implementation details / training instability / do
 @inproceedings{kbdnet2026,
   title     = {Kernel Basis Decomposition Network:
                Input-Adaptive Multi-Scale Convolution via Kernel Basis Decomposition},
-  author    = {Anonymous},
+  author    = {Jayson Guo},
   booktitle = {Under Review},
   year      = {2026}
 }
@@ -1022,8 +1022,8 @@ x ──→ KBD-Conv ── BN ── SiLU ──→ KBD-Conv ── BN ── (
 
 ```bash
 cd <你的工作目录>
-git clone <this-repo> KBD-Net
-cd KBD-Net/main
+git clone https://github.com/gqallen931/KBD-Net.git
+cd KBD-Net
 ```
 
 ### 2. 创建环境（三选一）
@@ -1711,12 +1711,13 @@ SOFTWARE.
 如果本项目对你的研究有用，请引用：
 
 ```bibtex
-@inproceedings{kbdnet2026,
-  title     = {Kernel Basis Decomposition Network:
-               Input-Adaptive Multi-Scale Convolution via Kernel Basis Decomposition},
-  author    = {Anonymous},
-  booktitle = {Under Review},
-  year      = {2026}
+@article{kbdnet2026,
+  title     = {KBD-Net: Dynamic Multi-Scale Feature Extraction via
+               Kernel Basis Decomposition},
+  author    = {Jayson Guo},
+  journal   = {Under Review},
+  year      = {2026},
+  note      = {Code: \url{https://github.com/gqallen931/KBD-Net}}
 }
 ```
 
